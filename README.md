@@ -33,7 +33,11 @@ But in the future, I'd like to do **Backend & Microservices, Game Development, R
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=go)
 
 ### I had experience && I actively use it
-![icons](https://go-skill-icons.vercel.app/api/icons?i=zed,helix,git,gitbash,github,codeberg,html,css,postgresql,kitty,nixos,windows)
+<p align="center">
+    <a href="https://go-skill-icons.netlify.app">
+        <img src="https://go-skill-icons.vercel.app/api/icons?i=zed,helix,git,gitbash,github,codeberg,html,css,postgresql,kitty,nixos,windows" />
+    </a>
+</p>
 
 ### I plan to study it further
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,linux,bash,blender,ros,goland,rustrover,datagrip,clion,redis,rust,py,lua)
