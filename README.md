@@ -36,7 +36,7 @@ But in the future, I'd like to do **Backend & Microservices, Game Development, R
 ![My stack](https://skill-icons-v2.vercel.app/api/icons?i=zed,helix,git,gitbash,github,codeberg,html,css,postgresql,kitty,nixos,windows&theme=light)
 
 ### I plan to study it further
-![My stack](https://skill-icons-v2.vercel.app/api/icons?i=docker,kubernetes,linux,bash,blender,godot,rustrover,datagrip,goland,pycharm,redis,rust,py,lua,java&theme=light)
+![My stack](https://skill-icons-v2.vercel.app/api/icons?i=docker,kubernetes,linux,bash,blender,godot,rustrover,datagrip,goland,pycharm,redis,rust,py,lua&theme=light)
 
 ### Experiments and interest
 ![My stack](https://skill-icons-v2.vercel.app/api/icons?i=julia,holyc,assembly&theme=light)
